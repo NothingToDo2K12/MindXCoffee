@@ -1,4 +1,5 @@
 require("dotenv").config();
+console.log(Boolean(process.env.CLOUDINARY_API_SECRET));
 const express = require('express');
 const upload = require("./middleware/multer"); 
 const cloudinary = require("./utils/cloudinary");
